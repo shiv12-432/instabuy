@@ -1,0 +1,786 @@
+2026-06-03 17:42:56 [restartedMain] INFO  c.i.oms.InstaBuyOmsApplication - Starting InstaBuyOmsApplication using Java 21.0.11 with PID 25780 (C:\Users\shivshankar.rajput\Downloads\instabuy-latest-main\instabuy-latest-main\InstaBuy-OMS-main\InstaBuy-OMS-main\target\classes started by shivshankar.rajput in C:\Users\shivshankar.rajput\Downloads\instabuy-latest-main\instabuy-latest-main\InstaBuy-OMS-main\InstaBuy-OMS-main)
+2026-06-03 17:42:56 [restartedMain] DEBUG c.i.oms.InstaBuyOmsApplication - Running with Spring Boot v3.2.5, Spring v6.1.6
+2026-06-03 17:42:56 [restartedMain] INFO  c.i.oms.InstaBuyOmsApplication - No active profile set, falling back to 1 default profile: "default"
+2026-06-03 17:43:02 [restartedMain] INFO  c.i.oms.InstaBuyOmsApplication - Started InstaBuyOmsApplication in 6.682 seconds (process running for 7.456)
+2026-06-03 17:44:01 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:44:01 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:44:35 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:44:35 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:44:49 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:44:49 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:45:25 [http-nio-8080-exec-7] INFO  c.instabuy.oms.service.AuthService - Login attempt for email: shiv@gmail.com
+2026-06-03 17:45:26 [http-nio-8080-exec-7] INFO  c.instabuy.oms.service.AuthService - Login successful for: shiv@gmail.com
+2026-06-03 17:45:26 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:45:26 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:45:31 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:45:31 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:45:46 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:45:46 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:45:51 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:45:56 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:01 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:06 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:11 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:16 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:21 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:26 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:31 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:36 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:41 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:46 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:51 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:46:56 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:01 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:06 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:09 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.AuthService - Login attempt for email: shivane5600@gmail.com
+2026-06-03 17:47:09 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.AuthService - Login successful for: shivane5600@gmail.com
+2026-06-03 17:47:09 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:09 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:09 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:09 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:11 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:12 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:12 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:15 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:15 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:16 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:18 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:18 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:21 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:21 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:21 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:24 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:24 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:26 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:27 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:27 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:30 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:30 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:31 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:34 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:34 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:36 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:37 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:37 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:40 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:40 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:43 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:43 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:46 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:46 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:48 [http-nio-8080-exec-1] INFO  c.instabuy.oms.service.AuthService - Login attempt for email: kanav@gmail.com
+2026-06-03 17:47:48 [http-nio-8080-exec-1] INFO  c.instabuy.oms.service.AuthService - Login successful for: kanav@gmail.com
+2026-06-03 17:47:48 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:47:48 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:47:49 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:49 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:52 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:52 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:53 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:47:55 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:55 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:47:58 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:47:58 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:01 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:01 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:04 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:04 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:05 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:48:05 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:48:07 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:07 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:10 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:10 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:13 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:13 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:16 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:16 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:19 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:19 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:22 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:22 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:25 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:25 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:28 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:28 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:31 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:31 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:53 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:48:53 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:48:53 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:49:03 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:03 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:06 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:06 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:09 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:09 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:12 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:12 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:15 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:15 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:19 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:19 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:22 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:22 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:25 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:25 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:28 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:28 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:31 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:31 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:34 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:34 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:37 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:37 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:40 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:40 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:43 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:43 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:45 [http-nio-8080-exec-10] WARN  c.instabuy.oms.service.EmailService - >>> [PAYMENT] OTP for kanav@gmail.com is: 047687
+2026-06-03 17:49:45 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.EmailService - OTP queued for kanav@gmail.com
+2026-06-03 17:49:46 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:46 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:49 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:49 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:52 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:52 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:53 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:49:55 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:55 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:49:55 [task-1] ERROR c.instabuy.oms.service.EmailSender - Failed to send email to kanav@gmail.com: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Exception reading response;
+  nested exception is:
+	java.net.SocketTimeoutException: Read timed out
+2026-06-03 17:49:58 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:49:58 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:01 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:01 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:50:04 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:04 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:50:07 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:07 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:50:10 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:10 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:50:13 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:13 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:50:16 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:50:16 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:46 [http-nio-8080-exec-9] WARN  c.instabuy.oms.service.EmailService - >>> [PAYMENT] OTP for kanav@gmail.com is: 413824
+2026-06-03 17:50:46 [http-nio-8080-exec-9] INFO  c.instabuy.oms.service.EmailService - OTP queued for kanav@gmail.com
+2026-06-03 17:50:53 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:50:53 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:50:53 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:50:56 [task-2] ERROR c.instabuy.oms.service.EmailSender - Failed to send email to kanav@gmail.com: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Exception reading response;
+  nested exception is:
+	java.net.SocketTimeoutException: Read timed out
+2026-06-03 17:51:16 [http-nio-8080-exec-6] INFO  c.i.oms.service.PaymentService - Processing payment for customer: kanav
+2026-06-03 17:51:16 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Creating order for customer: kanav, product: 13
+2026-06-03 17:51:16 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching product by id: 13
+2026-06-03 17:51:16 [http-nio-8080-exec-6] INFO  c.i.oms.service.ProductService - Stock reduced for product KET-EL-1800-001: -1
+2026-06-03 17:51:16 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Order created with id: 40
+2026-06-03 17:51:16 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 40
+2026-06-03 17:51:16 [http-nio-8080-exec-6] INFO  c.i.oms.service.PaymentService - Payment 39 succeeded
+2026-06-03 17:51:19 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:19 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:24 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:29 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:34 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:39 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:44 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:49 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:50 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:53 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:51:53 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:51:53 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:51:54 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:51:59 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:52:02 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:52:02 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:52:53 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:52:53 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:52:53 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:52:54 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:52:54 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:52:57 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:52:57 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:00 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:00 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:03 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:03 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:06 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:06 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:09 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:09 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:12 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:12 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:15 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:15 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:18 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:18 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:21 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:21 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:22 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:53:22 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:53:25 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:25 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:26 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:53:26 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:53:26 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:53:28 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:53:28 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: shiv
+2026-06-03 17:53:28 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:28 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:29 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:53:29 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:53:31 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:31 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:34 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:34 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:37 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:37 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:40 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:40 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:43 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:43 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:46 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:46 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:49 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:49 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:52 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:52 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:55 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:53:55 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:58 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:53:58 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:01 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:01 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:04 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:04 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:07 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:07 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:10 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:10 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:13 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:13 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:16 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:16 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:16 [http-nio-8080-exec-8] INFO  c.instabuy.oms.service.AuthService - Login attempt for email: admin
+2026-06-03 17:54:17 [http-nio-8080-exec-8] INFO  c.instabuy.oms.service.AuthService - Login successful for: admin
+2026-06-03 17:54:17 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:54:17 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:54:19 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:19 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:54:53 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:54:53 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:09 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:55:09 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:55:10 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:11 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:12 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:55:12 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:55:13 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:55:13 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:55:14 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:15 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:19 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:24 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:29 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:30 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:30 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:32 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 40
+2026-06-03 17:55:32 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.OrderService - Accepting order: 40
+2026-06-03 17:55:32 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 40
+2026-06-03 17:55:32 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.OrderService - Order 40 accepted successfully
+2026-06-03 17:55:32 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:32 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:33 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:33 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:35 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:36 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:36 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:39 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:55:39 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:55:40 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:40 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:40 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:43 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:43 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:44 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:55:45 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:46 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:46 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:49 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:49 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:49 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:55:50 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:52 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:52 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:54 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:55:55 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:55:55 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:55 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:58 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:55:58 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:55:59 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:00 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:01 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 40
+2026-06-03 17:56:01 [http-nio-8080-exec-6] WARN  c.i.o.e.GlobalExceptionHandler - Invalid state: You can only cancel orders that are still pending
+2026-06-03 17:56:01 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:01 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:04 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:04 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:04 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:05 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:07 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:07 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:09 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:10 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:10 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:10 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:13 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:13 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:14 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:15 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:16 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:16 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:19 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:19 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:19 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:20 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:22 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:22 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:24 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:25 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:25 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:25 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:28 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:28 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:29 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:30 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:31 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:31 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:34 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:34 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:34 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:37 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:37 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:39 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:44 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:49 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:53 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:56:53 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:56:53 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:56:54 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:56:59 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:04 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:06 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:09 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:14 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:16 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:18 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:57:18 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:20 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:21 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 17:57:21 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:23 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:23 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:25 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:28 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:30 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:33 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:35 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:38 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:40 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:43 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:45 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:48 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:50 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:53 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:57:53 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:57:55 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:57:58 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:00 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:58:03 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:05 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:58:08 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:10 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:58:13 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:15 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:58:18 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:24 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:29 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:34 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:39 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:44 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:49 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:53 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:58:53 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:58:54 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:58:59 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:03 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:03 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:04 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:04 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:04 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:59:04 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 17:59:06 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:06 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:09 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:11 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:14 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:14 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:15 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 40
+2026-06-03 17:59:15 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:16 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:18 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:18 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:19 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:19 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:21 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:24 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:24 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:25 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:26 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:29 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:30 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:31 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:34 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:35 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:36 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:39 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:40 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:41 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:44 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:44 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:45 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:46 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:47 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:49 [http-nio-8080-exec-8] INFO  c.instabuy.oms.service.OrderService - Delivering order: 40
+2026-06-03 17:59:49 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 40
+2026-06-03 17:59:49 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:49 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:49 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:51 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:51 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:54 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:55 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:55 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 17:59:56 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 17:59:59 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 17:59:59 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:01 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:00:04 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:04 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:06 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:00:09 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:09 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:11 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:00:14 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:14 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:16 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:00:16 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:00:18 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:00:18 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:00:19 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:20 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:24 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:25 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:29 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:30 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:34 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:35 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:39 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:40 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:44 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:45 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:48 [http-nio-8080-exec-6] WARN  c.instabuy.oms.service.EmailService - >>> [PAYMENT] OTP for kanav@gmail.com is: 942276
+2026-06-03 18:00:48 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.EmailService - OTP queued for kanav@gmail.com
+2026-06-03 18:00:50 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:53 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:00:55 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:00:58 [task-3] ERROR c.instabuy.oms.service.EmailSender - Failed to send email to kanav@gmail.com: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Exception reading response;
+  nested exception is:
+	java.net.SocketTimeoutException: Read timed out
+2026-06-03 18:01:00 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:01:05 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:01:10 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:01:15 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:01:28 [http-nio-8080-exec-1] INFO  c.i.oms.service.PaymentService - Processing payment for customer: kanav
+2026-06-03 18:01:28 [http-nio-8080-exec-1] INFO  c.instabuy.oms.service.OrderService - Creating order for customer: kanav, product: 15
+2026-06-03 18:01:28 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching product by id: 15
+2026-06-03 18:01:28 [http-nio-8080-exec-1] INFO  c.i.oms.service.ProductService - Stock reduced for product FIT-RES-BAND-001: -1
+2026-06-03 18:01:28 [http-nio-8080-exec-1] INFO  c.instabuy.oms.service.OrderService - Order created with id: 41
+2026-06-03 18:01:28 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 41
+2026-06-03 18:01:28 [http-nio-8080-exec-1] INFO  c.i.oms.service.PaymentService - Payment 40 succeeded
+2026-06-03 18:01:35 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:01:36 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:01:40 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:01:46 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:01:51 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:01:53 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:01:53 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:01:56 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:01 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:06 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:11 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:16 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:21 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:26 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:31 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:36 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:41 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:53 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:02:53 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:02:53 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:03:17 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:17 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:20 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:25 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:30 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:35 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:40 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:45 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:50 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:03:53 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:03:53 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:03:55 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:04:00 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:04:05 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:04:10 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:04:15 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:04:33 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:04:33 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: kanav
+2026-06-03 18:04:35 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:04:35 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:04:53 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:04:53 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:04:57 [http-nio-8080-exec-9] WARN  c.instabuy.oms.service.EmailService - >>> [REGISTRATION] OTP for pan@gmail.com is: 635925
+2026-06-03 18:04:57 [http-nio-8080-exec-9] INFO  c.instabuy.oms.service.EmailService - OTP queued for pan@gmail.com
+2026-06-03 18:05:07 [task-4] ERROR c.instabuy.oms.service.EmailSender - Failed to send email to pan@gmail.com: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Exception reading response;
+  nested exception is:
+	java.net.SocketTimeoutException: Read timed out
+2026-06-03 18:05:14 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.AuthService - Registering user with email: pan@gmail.com
+2026-06-03 18:05:14 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.AuthService - User registered successfully: pan@gmail.com
+2026-06-03 18:05:14 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.EmailService - Welcome email sent to pan@gmail.com
+2026-06-03 18:05:14 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:05:14 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:05:19 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:05:19 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:05:24 [task-5] ERROR c.instabuy.oms.service.EmailSender - Failed to send email to pan@gmail.com: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Exception reading response;
+  nested exception is:
+	java.net.SocketTimeoutException: Read timed out
+2026-06-03 18:05:26 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:05:26 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:05:28 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:05:28 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:05:49 [http-nio-8080-exec-1] WARN  c.instabuy.oms.service.EmailService - >>> [PAYMENT] OTP for pan@gmail.com is: 534627
+2026-06-03 18:05:49 [http-nio-8080-exec-1] INFO  c.instabuy.oms.service.EmailService - OTP queued for pan@gmail.com
+2026-06-03 18:05:53 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:05:53 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:05:59 [task-6] ERROR c.instabuy.oms.service.EmailSender - Failed to send email to pan@gmail.com: Mail server connection failed. Failed messages: jakarta.mail.MessagingException: Exception reading response;
+  nested exception is:
+	java.net.SocketTimeoutException: Read timed out
+2026-06-03 18:06:07 [http-nio-8080-exec-7] INFO  c.i.oms.service.PaymentService - Processing payment for customer: pan
+2026-06-03 18:06:07 [http-nio-8080-exec-7] INFO  c.instabuy.oms.service.OrderService - Creating order for customer: pan, product: 13
+2026-06-03 18:06:07 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching product by id: 13
+2026-06-03 18:06:07 [http-nio-8080-exec-7] INFO  c.i.oms.service.ProductService - Stock reduced for product KET-EL-1800-001: -1
+2026-06-03 18:06:07 [http-nio-8080-exec-7] INFO  c.instabuy.oms.service.OrderService - Order created with id: 42
+2026-06-03 18:06:07 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:06:07 [http-nio-8080-exec-7] INFO  c.i.oms.service.PaymentService - Payment 41 succeeded
+2026-06-03 18:06:08 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:08 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:13 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:06:13 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Cancelling order: 42
+2026-06-03 18:06:13 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:06:13 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching product by id: 13
+2026-06-03 18:06:13 [http-nio-8080-exec-6] INFO  c.i.oms.service.ProductService - Stock restored for product KET-EL-1800-001: +1
+2026-06-03 18:06:13 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Payment 41 marked as REFUNDED for cancelled order 42
+2026-06-03 18:06:13 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Order 42 cancelled successfully
+2026-06-03 18:06:13 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:13 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:19 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:19 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:19 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:19 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:24 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:24 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:26 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.OrderService - Restoring cancelled order: 42
+2026-06-03 18:06:26 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:06:26 [http-nio-8080-exec-10] INFO  c.i.oms.service.ProductService - Stock reduced for product KET-EL-1800-001: -1
+2026-06-03 18:06:26 [http-nio-8080-exec-10] INFO  c.instabuy.oms.service.OrderService - Order 42 restored to PENDING
+2026-06-03 18:06:26 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:29 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:06:29 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:06:29 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:30 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:33 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:06:34 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:34 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:35 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:38 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:39 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:06:40 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:43 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:44 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:06:45 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:48 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:49 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:06:50 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:53 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:54 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:06:55 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:06:58 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:06:59 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:00 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:03 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:04 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:05 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:08 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:09 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:10 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:13 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:14 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:15 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:18 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:07:18 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Cancelling order: 42
+2026-06-03 18:07:18 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:07:18 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching product by id: 13
+2026-06-03 18:07:18 [http-nio-8080-exec-6] INFO  c.i.oms.service.ProductService - Stock restored for product KET-EL-1800-001: +1
+2026-06-03 18:07:18 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Payment 41 marked as REFUNDED for cancelled order 42
+2026-06-03 18:07:18 [http-nio-8080-exec-6] INFO  c.instabuy.oms.service.OrderService - Order 42 cancelled successfully
+2026-06-03 18:07:18 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:18 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:19 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:20 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:20 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:22 [http-nio-8080-exec-4] INFO  c.instabuy.oms.service.OrderService - Restoring cancelled order: 42
+2026-06-03 18:07:22 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:07:22 [http-nio-8080-exec-4] INFO  c.i.oms.service.ProductService - Stock reduced for product KET-EL-1800-001: -1
+2026-06-03 18:07:22 [http-nio-8080-exec-4] INFO  c.instabuy.oms.service.OrderService - Order 42 restored to PENDING
+2026-06-03 18:07:22 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:24 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:24 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:24 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:25 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:26 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:28 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:29 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:30 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:30 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:07:30 [http-nio-8080-exec-1] INFO  c.instabuy.oms.service.OrderService - Accepting order: 42
+2026-06-03 18:07:30 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:07:30 [http-nio-8080-exec-1] INFO  c.instabuy.oms.service.OrderService - Order 42 accepted successfully
+2026-06-03 18:07:30 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:33 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:34 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:35 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:35 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:38 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:39 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:40 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:07:40 [http-nio-8080-exec-7] WARN  c.i.o.e.GlobalExceptionHandler - Invalid state: You can only cancel orders that are still pending
+2026-06-03 18:07:40 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:43 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:44 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:45 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:48 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:49 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:50 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:51 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:54 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:54 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:07:54 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:55 [http-nio-8080-exec-8] INFO  c.instabuy.oms.service.OrderService - Shipping order: 42
+2026-06-03 18:07:55 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:07:55 [http-nio-8080-exec-8] INFO  c.instabuy.oms.service.OrderService - Order 42 marked as shipped
+2026-06-03 18:07:55 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:07:57 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:58 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:07:59 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:00 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:01 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:01 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:04 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:05 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:05 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:07 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:08 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:10 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:12 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:12 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:12 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:12 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:12 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:15 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:15 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:15 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:17 [http-nio-8080-exec-5] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:18 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:18 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:20 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:21 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:21 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:22 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:22 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:23 [http-nio-8080-exec-8] INFO  c.instabuy.oms.service.OrderService - Delivering order: 42
+2026-06-03 18:08:23 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching order by id: 42
+2026-06-03 18:08:23 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:24 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:25 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:25 [http-nio-8080-exec-2] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:27 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:28 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:28 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:29 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:31 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:31 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:32 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:34 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:34 [http-nio-8080-exec-6] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:34 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:37 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:37 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:37 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:39 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:40 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:40 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:42 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:08:42 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching all products
+2026-06-03 18:08:42 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:43 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:43 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:43 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:43 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:46 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:46 [http-nio-8080-exec-5] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:47 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:48 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:49 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:49 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:52 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:52 [http-nio-8080-exec-7] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:52 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:53 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:55 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:55 [http-nio-8080-exec-4] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:57 [http-nio-8080-exec-9] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:08:58 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:08:58 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:08:58 [http-nio-8080-exec-3] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:08:59 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:09:01 [http-nio-8080-exec-9] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:09:01 [http-nio-8080-exec-1] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:09:01 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:09:03 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:09:03 [http-nio-8080-exec-10] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:09:03 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:09:06 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:09:06 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:09:07 [http-nio-8080-exec-3] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:09:08 [http-nio-8080-exec-4] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:09:09 [http-nio-8080-exec-6] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3
+2026-06-03 18:09:09 [http-nio-8080-exec-8] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:09:10 [http-nio-8080-exec-7] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:09:12 [http-nio-8080-exec-2] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for customer: pan
+2026-06-03 18:09:13 [http-nio-8080-exec-10] DEBUG c.instabuy.oms.service.OrderService - Fetching all orders
+2026-06-03 18:09:13 [http-nio-8080-exec-1] DEBUG c.i.oms.service.ProductService - Fetching products for seller: 3
+2026-06-03 18:09:13 [http-nio-8080-exec-8] DEBUG c.instabuy.oms.service.OrderService - Fetching orders for seller: 3

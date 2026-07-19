@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome to InstaBuy</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f1f5f9;">
+
+    <table width="100%" cellpadding="0" cellspacing="0" style="background-color:#f1f5f9;padding:32px 0;">
+        <tr>
+            <td align="center">
+
+                <!-- Container -->
+                <table width="480" cellpadding="0" cellspacing="0"
+                       style="background-color:#ffffff;border:1px solid #e2e8f0;font-family:Arial,Helvetica,sans-serif;">
+
+                    <!-- Header -->
+                    <tr>
+                        <td bgcolor="#1b2a4a" align="center" style="padding:32px;">
+                            <p style="margin:0 0 6px;color:#ffffff;font-size:24px;font-weight:bold;">
+                                Insta<span style="color:#f4a261;">Buy</span>
+                            </p>
+                            <p style="margin:0;color:#94a3b8;font-size:13px;">
+                                Your one-stop shop for everything
+                            </p>
+                        </td>
+                    </tr>
+
+                    <!-- Body -->
+                    <tr>
+                        <td style="padding:32px;">
+
+                            <p style="margin:0 0 12px;font-size:18px;font-weight:bold;color:#1e293b;">
+                                Welcome aboard, <span th:text="${name}">there</span>!
+                            </p>
+
+                            <p style="margin:0 0 20px;font-size:14px;color:#64748b;line-height:1.7;">
+                                Your account has been successfully created. You can now browse
+                                thousands of products, add them to your cart, and place orders
+                                — all in one place.
+                            </p>
+
+                            <!-- Highlight box -->
+                            <table width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:24px;">
+                                <tr>
+                                    <td bgcolor="#fff7ed"
+                                        style="padding:14px 16px;border-left:4px solid #e85c2e;">
+                                        <p style="margin:0;font-size:13px;font-weight:bold;color:#92400e;">
+                                            Start shopping today and enjoy fast delivery!
+                                        </p>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <p style="margin:0;font-size:12px;color:#94a3b8;">
+                                Thank you for joining InstaBuy. Happy shopping!
+                            </p>
+
+                        </td>
+                    </tr>
+
+                    <!-- Footer -->
+                    <tr>
+                        <td bgcolor="#f8fafc"
+                            style="padding:16px 32px;border-top:1px solid #e2e8f0;
+                                   text-align:center;font-size:11px;color:#94a3b8;">
+                            &copy; 2024 InstaBuy OMS. All rights reserved.
+                        </td>
+                    </tr>
+
+                </table>
+                <!-- End Container -->
+
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

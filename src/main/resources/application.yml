@@ -1,0 +1,159 @@
+# -----------------------------------------------
+# Common config (all environments)
+# -----------------------------------------------
+spring:
+  application:
+    name: instabuy-oms
+  profiles:
+    active: dev
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: ${DB_URL:jdbc:mysql://localhost:3306/instabuy_oms?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:change_me}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        dialect: org.hibernate.dialect.MySQL8Dialect
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${MAIL_USERNAME:change_me}
+    password: ${MAIL_PASSWORD:change_me}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          ssl:
+            trust: smtp.gmail.com
+          connectiontimeout: 10000
+          timeout: 10000
+          writetimeout: 10000
+
+server:
+  port: 8080
+
+# -----------------------------------------------
+# JWT
+# -----------------------------------------------
+jwt:
+  secret: ${JWT_SECRET:change-this-secret-before-deploying}
+  expiry-ms: 86400000
+  refresh-expiry-ms: 604800000
+
+# -----------------------------------------------
+# Stripe
+# -----------------------------------------------
+stripe:
+  secret:
+    key: ${STRIPE_SECRET_KEY:change_me}
+  publishable:
+    key: ${STRIPE_PUBLISHABLE_KEY:change_me}
+
+# -----------------------------------------------
+# Admin seed
+# -----------------------------------------------
+app:
+  admin:
+    login-id: admin
+    name: Admin
+    default-password: ${ADMIN_DEFAULT_PASSWORD:admin}
+
+  # -----------------------------------------------
+  # OTP
+  # -----------------------------------------------
+  otp:
+    validity-ms: 300000
+    resend-cooldown-seconds: 30
+    cleanup-delay-ms: 600000
+
+  # -----------------------------------------------
+  # Payment
+  # -----------------------------------------------
+  payment:
+    default-gateway: CARD
+
+  # -----------------------------------------------
+  # Shipment package pricing tiers
+  # -----------------------------------------------
+  shipment:
+    price:
+      10: 399
+      25: 799
+      50: 1499
+    default-package-suffix: " orders shipment"
+
+  # -----------------------------------------------
+  # Order delivery window (days)
+  # -----------------------------------------------
+  order:
+    delivery-start-days: 3
+    delivery-end-days: 6
+
+  # -----------------------------------------------
+  # Seller analytics
+  # -----------------------------------------------
+  seller:
+    commission-rate: 0.10
+
+  # -----------------------------------------------
+  # CORS
+  # -----------------------------------------------
+  cors:
+    allowed-origins: "http://localhost:*,http://127.0.0.1:*"
+
+---
+# -----------------------------------------------
+# Dev profile — local development only
+# DO NOT commit real credentials to source control
+# -----------------------------------------------
+spring:
+  config:
+    activate:
+      on-profile: dev
+  datasource:
+    url: jdbc:mysql://localhost:3306/instabuy_oms?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: root@39
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+  mail:
+    username: change_me
+    password: change_me
+
+jwt:
+  secret: dev-only-secret-key-not-for-production
+
+stripe:
+  secret:
+    key: sk_test_change_me
+  publishable:
+    key: pk_test_change_me
+
+app:
+  admin:
+    default-password: admin
+
+---
+# -----------------------------------------------
+# Prod profile — values must come from env vars
+# -----------------------------------------------
+spring:
+  config:
+    activate:
+      on-profile: prod
+  jpa:
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
